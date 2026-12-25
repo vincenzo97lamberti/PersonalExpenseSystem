@@ -17,7 +17,7 @@ PersonalExpenseSystem/
 
 # **Requisiti per l'Esecuzione**
 * Interprete: Python 3.10 o superiore (necessario per il supporto al costrutto match / case).  
-* Librerie utilizzate: esclusivamente moduli della libreria standard di Python (sqlite3, pathlib, datetime, math).  
+* Librerie utilizzate: esclusivamente moduli della libreria standard di Python (sqlite3, pathlib, datetime).  
 * Dipendenze esterne: nessuna (non è richiesta l'installazione di pacchetti tramite pip né di server database esterni, poiché SQLite crea e gestisce automaticamente il file spese.db al primo avvio).
 
 # **Istruzioni di Esecuzione**
